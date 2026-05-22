@@ -381,6 +381,169 @@ def send_bulk_email(sender_email, app_password, to_email, subject, message,
 
 # -----------------------------
 # STREAMLIT UI (ONLY ADD LOGIN GATE)
+
+st.markdown("""
+<style>
+
+/* MAIN APP */
+.stApp {
+    background-color: #F4F7FB;
+    color: #111827;
+}
+
+/* HIDE STREAMLIT */
+#MainMenu,
+footer,
+header,
+[data-testid="collapsedControl"],
+[data-testid="stSidebarCollapseButton"] {
+    display: none !important;
+}
+
+/* SIDEBAR */
+[data-testid="stSidebar"] {
+    background: #FFFFFF !important;
+    border-right: 1px solid #E5E7EB;
+}
+
+/* TITLES */
+h1, h2, h3, h4, h5, h6 {
+    color: #0F172A !important;
+    font-weight: 700 !important;
+}
+
+/* TEXT */
+p, span, label, div {
+    color: #111827 !important;
+}
+
+/* INPUTS */
+.stTextInput input,
+.stTextArea textarea {
+    background: #FFFFFF !important;
+    color: #111827 !important;
+    border: 1px solid #D1D5DB !important;
+    border-radius: 10px !important;
+}
+
+/* SELECTBOX */
+[data-baseweb="select"] > div {
+    background: #FFFFFF !important;
+    color: #111827 !important;
+    border: 1px solid #D1D5DB !important;
+    border-radius: 10px !important;
+}
+
+/* SELECT TEXT */
+[data-baseweb="select"] span {
+    color: #111827 !important;
+}
+
+/* DROPDOWN */
+div[role="listbox"] {
+    background: #FFFFFF !important;
+    border: 1px solid #D1D5DB !important;
+    border-radius: 10px !important;
+}
+
+/* OPTIONS */
+div[role="option"] {
+    background: #FFFFFF !important;
+    color: #111827 !important;
+}
+
+/* OPTION HOVER */
+div[role="option"]:hover {
+    background: #EAF2FF !important;
+    color: #003B73 !important;
+}
+
+/* BUTTONS */
+.stButton button {
+    background: #003B73 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+}
+
+/* BUTTON HOVER */
+.stButton button:hover {
+    background: #003B73 !important;
+    color: white !important;
+}
+
+/* DATAFRAME */
+[data-testid="stDataFrame"] {
+    background: #FFFFFF !important;
+    border: 1px solid #DDE3EA !important;
+    border-radius: 12px !important;
+}
+
+/* TABLE HEADER */
+[data-testid="stDataFrame"] thead tr th {
+    background: #EEF2F7 !important;
+    color: #111827 !important;
+    font-weight: 700 !important;
+}
+
+/* TABLE CELLS */
+[data-testid="stDataFrame"] td {
+    background: #FFFFFF !important;
+    color: #111827 !important;
+    border-bottom: 1px solid #EDF2F7 !important;
+}
+
+/* REMOVE BLACK GRID */
+.glideDataEditor,
+.stDataFrameGlideDataEditor,
+[data-testid="stDataFrame"] div {
+    background: #FFFFFF !important;
+    color: #111827 !important;
+}
+
+/* METRICS */
+[data-testid="stMetric"] {
+    background: #FFFFFF !important;
+    border: 1px solid #E5E7EB !important;
+    border-radius: 14px !important;
+    padding: 16px !important;
+}
+
+/* ALERTS */
+[data-testid="stAlert"] {
+    border-radius: 12px !important;
+}
+
+/* FILE UPLOADER */
+[data-testid="stFileUploader"] section {
+    background: #FFFFFF !important;
+    border: 1px dashed #CBD5E1 !important;
+    border-radius: 14px !important;
+}
+
+/* LOGIN BOX */
+.block-container {
+    padding-top: 2rem !important;
+}
+
+/* FOOTER */
+.custom-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: white;
+    border-top: 1px solid #E5E7EB;
+    padding: 10px;
+    text-align: center;
+    z-index: 999999;
+    font-size: 14px;
+    color: #475569;
+}
+
+</style>
+""", unsafe_allow_html=True)
 # -----------------------------
 require_login()  # <-- ONLY NEW (login gate)
 
