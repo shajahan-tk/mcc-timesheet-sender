@@ -12,6 +12,13 @@ from email.mime.application import MIMEApplication
 from datetime import datetime
 
 
+# MUST BE FIRST STREAMLIT COMMAND
+st.set_page_config(
+    page_title="MCC Mailer",
+    layout="wide",
+    initial_sidebar_state="expanded",
+)
+
 # -----------------------------
 # LOGIN (ONLY NEW)
 # -----------------------------
