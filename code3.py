@@ -178,22 +178,25 @@ def send_email(to_email, subject, file_path):
             P.O Box: 25301 &nbsp;|&nbsp; TRN: 104032010100003
         </div>
         """
-        terms_html = """
-         <hr style="border:none; border-top:1px solid #e6e6e6; margin:24px 0;">
-        <div style=" #ddd; border-radius:6px; padding:15px; margin-top:10px;">
-          <ol style="margin:0; padding-left:20px; line-height:1.6; color:#222; font-family:Arial, sans-serif;">
-            <p style="margin-top:15px; font-weight:bold;">Terms &amp; Conditions:</p>
-            
-         <b><li>The invoice date should be 31 December 2025.</li>
-            <li>Mention both companies' Tax Registration No. (TRN) if it's a TAX Invoice, and please ensure that our company's TRN and name, exactly as provided below, must be included on your invoice.</li>
-            <li>Attach the Timesheet and signed LPO, otherwise the Invoice will not be accepted.</li>
-            <li>Total amount in words must be mentioned in the Invoice, otherwise the Invoice will not be accepted.</li>
-            <li>If any worker hours are missing from your timesheet, you must inform us within two (2) working days.</li>
-            <li>Must attach a NOC letter without a VAT invoice &amp; TRN certificate with a VAT invoice, otherwise your invoice will not be accepted.</li>
-            <li>Note: Invoice submission via email or WhatsApp will not be acknowledged, and payment will not be processed.</li></b>
-          </ol>
-        </div>
-        """
+terms_html = """
+<hr style="border:none; border-top:1px solid #e6e6e6; margin:24px 0;">
+
+<div style="background:#f9f9f9; border:1px solid #ddd; border-radius:6px; padding:15px; margin-top:10px; font-family:Arial, sans-serif; color:#222;">
+
+  <p style="margin:0 0 10px 0; font-weight:bold;">Terms &amp; Conditions:</p>
+
+  <ol style="margin:0; padding-left:20px; line-height:1.6;">
+    <li>The invoice date should be 31 December 2025.</li>
+    <li>Mention both companies' Tax Registration No. (TRN) if it's a TAX Invoice. Ensure that our company's TRN and name, exactly as provided below, are included on your invoice.</li>
+    <li>Attach the Timesheet and signed LPO, otherwise the Invoice will not be accepted.</li>
+    <li>Total amount in words must be mentioned in the Invoice, otherwise the Invoice will not be accepted.</li>
+    <li>If any worker hours are missing from your timesheet, you must inform us within two (2) working days.</li>
+    <li>Must attach a NOC letter without a VAT invoice &amp; TRN certificate with a VAT invoice, otherwise your invoice will not be accepted.</li>
+    <li>Note: Invoice submission via email or WhatsApp will not be acknowledged, and payment will not be processed.</li>
+  </ol>
+
+</div>
+"""
         footer_html ="""
          <div style="margin-top:10px; color:#666;">
         <p style="margin-top:20px;">Regards,<br><b>MCC ON DEMAND LABORS SUPPLY L.L.C</b></p>

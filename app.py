@@ -195,20 +195,37 @@ def build_timesheet_html(clean_name: str, first_slot_deadline: str, invoice_date
     <p><b>PLEASE FIND THE ATTACHED TIMESHEET.</b></p>
     """
 
+    important_notice_html = """
+<div style="margin:20px 10px; padding:16px 20px; background:#f3ecd2; 
+            border:1px solid #e0c97f; border-radius:4px; 
+            font-family:Arial, sans-serif; color:#222;">
+    
+    <div style="font-weight:700; color:#c21c1c; margin-bottom:8px; font-size:16px;">
+        Important Notice:
+    </div>
+
+    <div style="line-height:1.7; font-size:14px; text-align:justify;">
+        Please note that rates for certain trades have been revised due to the ongoing war situation and material shortages.
+        As our major clients have adjusted their rates, we are required to implement corresponding revisions.
+        We appreciate your understanding and assure you that we will review and improve rates once conditions stabilize.
+        <br><br>
+        For any rate revision queries, please contact your concerned executive.
+    </div>
+</div>
+"""
+
     terms_html = f"""
     <hr style="border:none; border-top:1px solid #e6e6e6; margin:24px 0;">
     <div style="border-radius:6px; padding:15px; margin-top:10px;">
+      <p style="margin-top:15px; font-weight:bold; font-family:Arial, sans-serif;">Terms &amp; Conditions:</p>
       <ol style="margin:0; padding-left:20px; line-height:1.6; color:#222; font-family:Arial, sans-serif;">
-        <p style="margin-top:15px; font-weight:bold;">Terms &amp; Conditions:</p>
-        <b>
-        <li>The invoice date should be {invoice_date}.</li>
-        <li>Mention both companies' Tax Registration No. (TRN) if it's a TAX Invoice, and please ensure that our company's TRN and name, exactly as provided below, must be included on your invoice.</li>
-        <li>Attach the Timesheet and signed LPO, otherwise the Invoice will not be accepted.</li>
-        <li>Total amount in words must be mentioned in the Invoice, otherwise the Invoice will not be accepted.</li>
-        <li>If any worker hours are missing from your timesheet, you must inform us within two (2) working days.</li>
-        <li>Must attach a NOC letter without a VAT invoice &amp; TRN certificate with a VAT invoice, otherwise your invoice will not be accepted.</li>
-        <li>Note: Invoice submission via email or WhatsApp will not be acknowledged, and payment will not be processed.</li>
-        </b>
+        <li><b>The invoice date should be {invoice_date}.</b></li>
+        <li><b>Mention both companies' Tax Registration No. (TRN) if it's a TAX Invoice, and please ensure that our company's TRN and name, exactly as provided below, must be included on your invoice.</b></li>
+        <li><b>Attach the Timesheet and signed LPO, otherwise the Invoice will not be accepted.</b></li>
+        <li><b>Total amount in words must be mentioned in the Invoice, otherwise the Invoice will not be accepted.</b></li>
+        <li><b>If any worker hours are missing from your timesheet, you must inform us within two (2) working days.</b></li>
+        <li><b>Must attach a NOC letter without a VAT invoice &amp; TRN certificate with a VAT invoice, otherwise your invoice will not be accepted.</b></li>
+        <li><b>Note: Invoice submission via email or WhatsApp will not be acknowledged, and payment will not be processed.</b></li>
       </ol>
     </div>
     """
@@ -247,6 +264,7 @@ def build_timesheet_html(clean_name: str, first_slot_deadline: str, invoice_date
         <div style="max-width:680px; margin:0 auto; padding:0;">
             {bg_html}
             {announcement_html}
+            {important_notice_html}
             {terms_html}
             <div style="text-align:center; margin:16px 0;">
                 <img src="cid:logo_mcc" alt="MCC GROUP" style="max-width:220px; height:auto;" />
